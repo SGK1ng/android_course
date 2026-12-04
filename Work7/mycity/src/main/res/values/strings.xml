@@ -1,0 +1,29 @@
+<resources>
+  <string name="app_name">Мой Магнитогорск</string>
+  <string name="categories">Категории</string>
+  <string name="places">Места</string>
+  <string name="details">Подробнее</string>
+  <string name="back">Назад</string>
+  <string name="choose_place">Выберите место из списка</string>
+  <string name="parks">Парки</string>
+  <string name="culture">Культура</string>
+  <string name="monuments">Памятники</string>
+  <string name="eternal_title">Парк у Вечного огня</string>
+  <string name="eternal_description">Прогулки на берегу Урала и знакомство с мемориальным комплексом.</string>
+  <string name="attraction_title">Притяжение</string>
+  <string name="attraction_description">Городское пространство для прогулок, отдыха и спортивных занятий.</string>
+  <string name="veterans_title">Парк Ветеранов Магнитки</string>
+  <string name="veterans_description">Зелёная территория для спокойных прогулок.</string>
+  <string name="drama_title">Драматический театр имени А. С. Пушкина</string>
+  <string name="drama_description">Драматические спектакли и знакомство с театральной жизнью города.</string>
+  <string name="opera_title">Театр оперы и балета</string>
+  <string name="opera_description">Музыкальные постановки и балетные спектакли.</string>
+  <string name="gallery_title">Картинная галерея</string>
+  <string name="gallery_description">Выставки живописи и других видов изобразительного искусства.</string>
+  <string name="rear_title">Тыл — фронту</string>
+  <string name="rear_description">Монумент посвящён вкладу тружеников тыла в Победу.</string>
+  <string name="tent_title">Первая палатка</string>
+  <string name="tent_description">Памятник первым строителям Магнитогорска.</string>
+  <string name="glory_title">Стела трудовой доблести</string>
+  <string name="glory_description">Памятный знак, посвящённый трудовому подвигу жителей города.</string>
+</resources>
