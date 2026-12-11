@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bookshelf</string>
+    <string name="loading_failed">Loading failed</string>
+    <string name="retry">Retry</string>
+    <string name="empty">No results</string>
+    <string name="unknown_title">Unknown title</string>
+</resources>

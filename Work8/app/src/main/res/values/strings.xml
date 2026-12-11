@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Race Tracker</string>
+    <string name="player_one">Player 1</string>
+    <string name="player_two">Player 2</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="progress">%1$d%%</string>
+</resources>
