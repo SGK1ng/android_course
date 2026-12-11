@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Flight Search</string>
+    <string name="search">Airport name or IATA code</string>
+    <string name="favorites">Favorite flights</string>
+    <string name="results">Flights from %1$s</string>
+    <string name="suggestions">Airports</string>
+    <string name="empty_favorites">No favorite flights yet</string>
+    <string name="no_results">No matching airports</string>
+    <string name="loading">Loading…</string>
+    <string name="depart">DEPART</string>
+    <string name="arrive">ARRIVE</string>
+    <string name="save">Save favorite</string>
+    <string name="remove">Remove favorite</string>
+    <string name="clear">Clear search</string>
+    <string name="missing_db">Install the official flight_search.db in assets/database, then rebuild.</string>
+</resources>
